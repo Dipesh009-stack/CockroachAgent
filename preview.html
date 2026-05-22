@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cockroach Agent Preview</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Workspace navigation">
+        <div class="brand">
+          <div class="brand-mark">CA</div>
+          <div>
+            <strong>Cockroach Agent</strong>
+            <span>Business Assistant</span>
+          </div>
+        </div>
+        <button class="business-switcher" type="button">
+          <span>
+            <strong>Harbor Table</strong>
+            <small>Restaurant workspace</small>
+          </span>
+          <span aria-hidden="true">v</span>
+        </button>
+        <nav class="nav-list">
+          <a class="nav-item active" href="#chat">Chat</a>
+          <a class="nav-item" href="#dashboard">Dashboard</a>
+          <a class="nav-item" href="#documents">Documents</a>
+          <a class="nav-item" href="#analytics">Analytics</a>
+          <a class="nav-item" href="#tasks">Tasks</a>
+          <a class="nav-item" href="#team">Team</a>
+        </nav>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Friday, May 22</p>
+            <h1>Restaurant intelligence console</h1>
+          </div>
+          <div class="topbar-actions">
+            <label class="search-box">
+              <input type="search" placeholder="Search docs, chats, tasks" />
+            </label>
+            <button class="primary-button" type="button">New workspace</button>
+          </div>
+        </header>
+
+        <section class="content-grid" id="chat">
+          <section class="chat-panel" aria-label="Assistant chat">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">AI assistant</p>
+                <h2>Ask about the business</h2>
+              </div>
+              <span class="status-pill">Local preview</span>
+            </div>
+            <div class="suggestion-row" aria-label="Suggested prompts">
+              <button class="prompt-chip selected" type="button">What changed in our weekend dinner sales?</button>
+              <button class="prompt-chip" type="button">Summarize the latest supplier invoices.</button>
+              <button class="prompt-chip" type="button">Which menu items should we promote tonight?</button>
+              <button class="prompt-chip" type="button">Find gaps in our staff schedule for Monday.</button>
+            </div>
+            <div class="message-list">
+              <article class="message assistant">
+                <div class="avatar" aria-hidden="true">AI</div>
+                <p>
+                  Good morning. I can help inspect sales, menu notes, supplier invoices,
+                  schedules, and uploaded restaurant documents. What would you like to
+                  understand first?
+                </p>
+              </article>
+              <article class="message user">
+                <div class="avatar" aria-hidden="true">D</div>
+                <p>What changed in our weekend dinner sales?</p>
+              </article>
+              <article class="message assistant">
+                <div class="avatar" aria-hidden="true">AI</div>
+                <p>
+                  This is a UI-only preview. Once the backend is connected, this answer
+                  will use retrieved business context from the restaurant knowledge base.
+                </p>
+              </article>
+            </div>
+            <form class="composer">
+              <button class="composer-icon" type="button" aria-label="Attach file">+</button>
+              <input placeholder="Ask about sales, menus, schedules, invoices, or policies" />
+              <button class="send-button" type="button" aria-label="Send message">></button>
+            </form>
+          </section>
+
+          <aside class="context-panel" aria-label="Business context">
+            <section class="upload-zone" id="documents">
+              <div class="upload-icon">Up</div>
+              <h2>Upload business data</h2>
+              <p>Drop menus, invoices, shift notes, sales exports, or policies here for indexing.</p>
+              <button class="secondary-button" type="button">Choose files</button>
+            </section>
+            <section class="metric-grid" aria-label="Workspace metrics">
+              <div class="metric-card"><span>Indexed docs</span><strong>128</strong></div>
+              <div class="metric-card"><span>Open tasks</span><strong>9</strong></div>
+              <div class="metric-card"><span>Avg. answer time</span><strong>4.2s</strong></div>
+            </section>
+            <section class="source-list" aria-label="Connected sources">
+              <div class="section-title"><h2>Knowledge sources</h2></div>
+              <article class="source-card">
+                <div class="source-icon">Doc</div>
+                <div><h3>April sales export.csv</h3><p>POS data - Updated 2h ago</p></div>
+                <span>Indexed</span>
+              </article>
+              <article class="source-card">
+                <div class="source-icon">Doc</div>
+                <div><h3>Spring menu notes.pdf</h3><p>Menu docs - Updated yesterday</p></div>
+                <span>Indexed</span>
+              </article>
+              <article class="source-card">
+                <div class="source-icon">Doc</div>
+                <div><h3>Supplier invoices</h3><p>Storage folder - 12 files</p></div>
+                <span>Watching</span>
+              </article>
+            </section>
+            <section class="agenda-card">
+              <div class="section-title"><h2>Today</h2></div>
+              <ul>
+                <li>Review weekend staffing forecast</li>
+                <li>Check seafood supplier variance</li>
+                <li>Draft Monday prep summary</li>
+              </ul>
+            </section>
+          </aside>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
